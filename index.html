@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Finder - Descoperă Cărți Noi</title>
+    <meta name="description" content="Caută și descoperă cărți după titlu, autor sau subiect">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Book Finder</h1>
+            <p class="subtitle">Descoperă următoarea ta carte preferată</p>
+        </header>
+
+        <main>
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    class="search-input" 
+                    placeholder="Caută după titlu, autor sau subiect..."
+                    aria-label="Caută cărți"
+                >
+                <button class="search-button" aria-label="Începe căutarea">
+                    Caută
+                </button>
+            </div>
+
+            <div class="books-grid">
+                <!-- Rezultatele căutării vor fi afișate aici dinamic -->
+                <div class="initial-message">
+                    Introdu un termen de căutare pentru a descoperi cărți noi
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by Open Library API</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
